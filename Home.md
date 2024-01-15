@@ -1,5 +1,5 @@
 ## Bekijk mijn proces:
-Hieronder zie je een lijst en zie je hoe ik tot het eindresultaat ben gekomen, door deze DLC's
+Hieronder zie je een lijst en zie je hoe ik tot het eindresultaat ben gekomen, door deze DLC's:
 * [1. Analyseren](https://github.com/Lmikkers/fix-the-flow-interactive-website/wiki/1.-Analyseren)
 * [2. Ontwerpen](https://github.com/Lmikkers/fix-the-flow-interactive-website/wiki/2.-Ontwerpen)
 * [3. Bouwen](https://github.com/Lmikkers/fix-the-flow-interactive-website/wiki/3.-Bouwen)
