@@ -1,7 +1,7 @@
 ### Feedforward
 Met het menu laat ik feedforward zien, je ziet namelijk wat er komen gaat en waar je al op kunt klikken
 
-<img width="600" src="https://github.com/Lmikkers/fix-the-flow-interactive-website/assets/94455811/294fc97c-f835-4a48-98df-22e4b772f169">
+<img width="750" src="https://github.com/Lmikkers/fix-the-flow-interactive-website/assets/94455811/294fc97c-f835-4a48-98df-22e4b772f169">
 
 
 
