@@ -1,0 +1,1 @@
+hierin zetten wat de feedback, feedforward & progressive disclosure zijn.
