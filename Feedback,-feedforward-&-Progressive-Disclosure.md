@@ -22,3 +22,16 @@ Ik heb progressive disclosure ook gebruikt bij het mobiele menu
 <img width="400px" src="https://github.com/Lmikkers/fix-the-flow-interactive-website/assets/94455811/87c14cc5-7522-4ce7-b9b6-bcf72f7dec40">
 <img width="400px" src="https://github.com/Lmikkers/fix-the-flow-interactive-website/assets/94455811/eb569088-111f-4e66-900e-516097ffc85c">
 
+
+## Zero state
+> Wat is er?
+
+Er is een pagina met info over het besparen van regenwater. Je kan meer informatie vinden door middel van artikelen en er is een formulier die je kan invullen om meer informatie te krijgen over bRain.
+
+> Waar ben je?
+
+Je bent op de homepagina van de site, het is een onepage waar je door heen kunt navigeren d.m.v. het menu.
+
+> Waar kan je naartoe?
+
+Je kunt naar verschillende kopjes linken waar informatie staat over bRAIN, je kunt verschillende artikelen aanklikken en je kunt een formulier invullen.
