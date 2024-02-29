@@ -26,7 +26,7 @@ Ik heb progressive disclosure ook gebruikt bij het mobiele menu
 ## Zero state
 > Wat is er?
 
-Er is een pagina met info over het besparen van regenwater. Je kan meer informatie vinden door middel van artikelen en er is een formulier die je kan invullen om meer informatie te krijgen over bRain.
+Een pagina met informatie over bRAIN het besparen van regenwater. Je kunt via het menu naar verschillende kopjes linken, je kunt ook meer informatie vinden door de nieuwsartikelen en je kan een formulier invullen om meer informatie te krijgen over bRAIN
 
 > Waar ben je?
 
