@@ -12,13 +12,3 @@ Hieronder zie je een lijst en zie je hoe ik tot het eindresultaat ben gekomen, d
 
 1. [Fix the flow UI Events](https://github.com/Lmikkers/fix-the-flow-ui-events/wiki)
 2. [Fix the Wireflow](https://github.com/Lmikkers/fix-the-flow-wireflow/wiki)
-
-
-**Deze opdracht is done als:** (nog doen)
-
-* Je hebt een interactie gecodeerd en het proces en eindresultaat gedocumenteerd in de Readme
-> Dit nog in de readme zetten
-* Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt
-> Moet nog feedback krijgen/ vragen
-* Je hebt een user test gedaan en de test gedocumenteerd in de wiki
-> User test doen en dit documenteren in de wiki
